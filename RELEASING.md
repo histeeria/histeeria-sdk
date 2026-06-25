@@ -1,6 +1,8 @@
 # Releasing Histeeria SDK
 
-Both packages publish automatically when you push a semver tag to `main`:
+> **First release?** Complete the [one-time setup](#one-time-setup-required-before-the-first-release) below (~5 minutes), then re-run the workflow: [Actions → Release → Run workflow](https://github.com/histeeria/histeeria-sdk/actions/workflows/release.yml) with tag `v0.1.0`.
+
+Both packages publish automatically when you push a semver tag:
 
 ```bash
 git tag v0.1.0
