@@ -1,0 +1,50 @@
+{
+  "name": "histeeria",
+  "version": "0.1.0",
+  "description": "Histeeria SDK — observe and score your AI agent's judgement. Zero latency, zero dependencies.",
+  "license": "Apache-2.0",
+  "author": "Histeeria",
+  "homepage": "https://histeeria.com",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/histeeria/histeeria-sdk.git",
+    "directory": "typescript"
+  },
+  "keywords": [
+    "llm",
+    "agents",
+    "observability",
+    "evaluation",
+    "ai",
+    "monitoring"
+  ],
+  "type": "module",
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    }
+  },
+  "files": [
+    "dist"
+  ],
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "build": "tsup src/index.ts --format cjs,esm --dts --clean",
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test test/*.test.ts",
+    "prepublishOnly": "npm run build"
+  },
+  "devDependencies": {
+    "@types/node": "^20.11.0",
+    "tsup": "^8.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.4.0"
+  }
+}
