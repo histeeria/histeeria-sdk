@@ -7,7 +7,7 @@ name = "histeeria"
 version = "0.1.0"
 description = "Histeeria SDK — observe and score your AI agent's judgement. Zero latency, zero dependencies."
 readme = "README.md"
-license = { text = "Apache-2.0" }
+license = "Apache-2.0"
 requires-python = ">=3.8"
 authors = [{ name = "Histeeria" }]
 keywords = ["llm", "agents", "observability", "evaluation", "ai", "monitoring"]

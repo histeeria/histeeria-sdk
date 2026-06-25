@@ -36,6 +36,15 @@ h.observe({ input: messages, output: response, agentId: "agent_001", domain: "cu
 Get your API key by signing in at [app.histeeria.com](https://app.histeeria.com)
 and completing onboarding.
 
+## Releases
+
+Published on every semver tag (`v*.*.*`). See [RELEASING.md](./RELEASING.md) for maintainer setup.
+
+```bash
+pip install histeeria      # Python 3.8+
+npm install histeeria      # Node 18+
+```
+
 ## License
 
 Apache-2.0

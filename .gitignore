@@ -148,6 +148,8 @@ __pycache__/
 *.egg-info/
 .eggs/
 build/
+dist/
+.python-version
 .pytest_cache/
 .ruff_cache/
 .mypy_cache/
